@@ -30,6 +30,6 @@
 ### งาน Integrity Checking in Linux
 
 
-**→ [Integrity Checking](https://kidbank201.github.io/Integrity-Checking)
+**→ [Integrity Checking](https://kidbank201.github.io/Integrity-checking)
 
 ---
