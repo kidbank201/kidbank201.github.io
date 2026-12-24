@@ -30,6 +30,12 @@
 ### งาน Integrity Checking in Linux
 
 
-**→ [Integrity Checking](https://kidbank201.github.io/Integrity-checking)
+**→ [Integrity Checking](https://kidbank201.github.io/Integrity-checking)**
+
+---
+
+### งาน X mas & HappyNewYear
+
+**→ [X mas 2027](https://kidbank201.github.io/Steg)**
 
 ---
